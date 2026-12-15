@@ -1,0 +1,238 @@
+============================================================
+PROJECT: AGENT RUN MONITOR AND EVALUATION DASHBOARD
+PROMPT HISTORY
+============================================================
+
+Development Tool: ChatGPT
+Technology Stack: Python, Streamlit, SQLite
+Development Environment: Visual Studio Code
+Development Mode: AI-Assisted Development
+Agent Mode: Mock Response Mode
+
+------------------------------------------------------------
+PROMPT 1: REQUIREMENT ANALYSIS AND PROJECT PLANNING
+------------------------------------------------------------
+
+I have been assigned a Skill Lab project titled
+"Agent Run Monitor and Evaluation Dashboard".
+
+The project must be developed using Python, Streamlit,
+SQLite, Python Virtual Environment, Git and GitHub.
+
+Help me understand the project requirements and divide
+the application into manageable development stages.
+
+The application should monitor AI agent executions,
+record execution traces, calculate performance metrics,
+evaluate test cases and analyse failures.
+
+Explain the features, architecture, database requirements
+and implementation plan in beginner-friendly steps.
+
+------------------------------------------------------------
+PROMPT 2: DEVELOPMENT ENVIRONMENT SETUP
+------------------------------------------------------------
+
+Guide me step by step to prepare my Windows development
+environment using Visual Studio Code.
+
+Help me check Python and Git installations, create a
+project folder, configure a Python virtual environment
+and install the required packages.
+
+Explain each command and wait for confirmation before
+moving to the next step.
+
+------------------------------------------------------------
+PROMPT 3: STREAMLIT APPLICATION GENERATION
+------------------------------------------------------------
+
+Create a basic Streamlit application for the
+Agent Run Monitor and Evaluation Dashboard.
+
+Include a page title, application description,
+main features and a success message.
+
+Configure the page layout and make the application
+run locally through Streamlit.
+
+------------------------------------------------------------
+PROMPT 4: DATABASE DESIGN
+------------------------------------------------------------
+
+Design and implement an SQLite database named
+agent_monitor.db for the Agent Run Monitor project.
+
+Create the following tables:
+
+1. agent_runs
+2. run_steps
+3. test_cases
+
+The agent_runs table must store run ID, agent name,
+user input, final status, execution duration,
+estimated cost and creation timestamp.
+
+The run_steps table must store individual execution
+steps, tool names, step status, duration and errors.
+
+The test_cases table must store test names, input,
+expected behaviour, actual behaviour and result.
+
+Use Python's sqlite3 module and provide functions
+for database initialization, insertion and retrieval.
+
+------------------------------------------------------------
+PROMPT 5: SIMULATED AI AGENT DEVELOPMENT
+------------------------------------------------------------
+
+Develop a simulated Student Services Assistant
+using Python.
+
+The agent should:
+
+1. Accept user requests.
+2. Generate a unique run ID.
+3. Record planning and tool execution steps.
+4. Simulate successful tool calls.
+5. Simulate temporary failures and retries.
+6. Simulate permanent failures and timeouts.
+7. Handle unsupported requests safely.
+8. Generate a final response.
+9. Store the execution record and all trace steps
+   in the SQLite database.
+
+Use mock-response mode so the application works
+without an external AI API key.
+
+------------------------------------------------------------
+PROMPT 6: TEST CASE EVALUATION ENGINE
+------------------------------------------------------------
+
+Develop an evaluation engine for the simulated agent.
+
+Create at least eight predefined test cases covering:
+
+1. Normal student query.
+2. Course information query.
+3. Retry scenario.
+4. Temporary tool failure.
+5. Tool timeout.
+6. Permanent tool failure.
+7. Unsupported request.
+8. Empty input validation.
+
+Compare expected behaviour with actual behaviour.
+
+Store evaluation results in SQLite and display
+Pass or Fail for each test case.
+
+------------------------------------------------------------
+PROMPT 7: MAIN DASHBOARD DEVELOPMENT
+------------------------------------------------------------
+
+Create a complete Streamlit dashboard for the
+Agent Run Monitor and Evaluation Dashboard.
+
+Include the following navigation pages:
+
+1. Overview
+2. Run Agent
+3. Execution Traces
+4. Test Evaluation
+5. Failure Analysis
+
+The Overview page should display total runs,
+success rate, failed runs, average duration,
+retry count and total test cases.
+
+The Run Agent page should accept user input,
+execute the simulated agent and display results.
+
+The Execution Traces page should display
+individual execution steps and error details.
+
+The Test Evaluation page should display
+test cases and their evaluation results.
+
+The Failure Analysis page should identify
+failed runs, slowest execution steps and
+frequent failure messages.
+
+Use SQLite database records to populate the
+dashboard dynamically.
+
+Create a professional dark-themed interface.
+
+------------------------------------------------------------
+PROMPT 8: DEBUGGING AND IMPROVEMENT
+------------------------------------------------------------
+
+Review the application and help identify and fix
+implementation errors.
+
+Check database storage, execution trace recording,
+test evaluation and dashboard navigation.
+
+Ensure that the Tool Call step does not remain
+in Running status after execution has completed.
+
+Improve validation and error handling where needed.
+
+Provide complete replacement code when a file
+needs to be modified.
+
+------------------------------------------------------------
+PROMPT 9: SAMPLE DATA GENERATION
+------------------------------------------------------------
+
+Create a Python seed-data script named seed_data.py
+to generate at least 20 agent-run records.
+
+Include a mixture of successful executions,
+temporary failures, retries, timeouts and
+permanent tool failures.
+
+Store all generated runs and their execution
+steps in the SQLite database.
+
+Avoid unnecessary duplicate records when
+the required number of records already exists.
+
+------------------------------------------------------------
+PROMPT 10: APPLICATION VERIFICATION
+------------------------------------------------------------
+
+Help verify the completed application.
+
+Check that:
+
+1. The dashboard displays database metrics.
+2. Agent requests execute successfully.
+3. Execution traces are stored and retrievable.
+4. All eight test cases can be evaluated.
+5. Failed runs display error details.
+6. The application handles empty input.
+7. Sample data is available for demonstration.
+
+------------------------------------------------------------
+PROMPT 11: DOCUMENTATION AND SUBMISSION
+------------------------------------------------------------
+
+Help prepare the project documentation and
+submission materials.
+
+Create a README with installation instructions,
+dependencies, database information and
+application execution steps.
+
+Organise the development prompt history,
+screenshots, project report and presentation.
+
+Ensure the documentation explains the architecture,
+database design, implemented features, testing,
+limitations and learning outcomes.
+
+------------------------------------------------------------
+END OF PROMPT HISTORY
+------------------------------------------------------------
