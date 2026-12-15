@@ -101,7 +101,7 @@ Stores test names, input text, expected behaviour, actual behaviour and evaluati
 ### Step 1: Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Dharshini-219/Agent-Run-Monitor
 cd Agent_Run_Monitor
 ```
 
